@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\Naresh It\Java Lab\18 - OCTOBER ( BLC OR ELC CLASS )\.metadata\.plugins\org.eclipse.jdt.core
+599712063.index
+1870814099.index
+1865797976.index

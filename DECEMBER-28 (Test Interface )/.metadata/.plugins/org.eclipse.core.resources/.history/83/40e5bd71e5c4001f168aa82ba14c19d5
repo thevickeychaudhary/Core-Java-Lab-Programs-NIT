@@ -1,0 +1,60 @@
+package InterFace_Test;
+
+import java.util.function.Function;
+
+public class TemperatureDemo {
+    private double temperature;
+    private double humidity;
+
+    // Parameterized constructor
+    public SensorData(double temperature, double humidity) {
+        this.temperature = temperature;
+        this.humidity = humidity;
+    }
+
+    // Getter for temperature
+    public double getTemperature() {
+        return temperature;
+    }
+
+    // Setter for temperature
+    public void setTemperature(double temperature) {
+        this.temperature = temperature;
+    }
+
+    // Getter for humidity
+    public double getHumidity() {
+        return humidity;
+    }
+
+    // Setter for humidity
+    public void setHumidity(double humidity) {
+        this.humidity = humidity;
+    }
+
+    public static void main(String[] args) {
+        // Create a SensorData instance
+        SensorData sensor = new SensorData(28.5, 65.0);
+
+        // Define a Function to extract temperature from SensorData
+        Function<SensorData, Double> getTemperature = SensorData::getTemperature;
+
+        // Apply the function to get the temperature
+        double temperature = getTemperature.apply(sensor);
+
+        // Display the temperature
+        System.out.printf("Temperature: %.2f\n", temperature);
+
+        // Define a threshold value
+        double threshold = 25.0;
+
+        // Define a Function to check if temperature exceeds the threshold
+        Function<Double, Boolean> isAboveThreshold = temp -> temp > threshold;
+
+        // Apply the function to check if the temperature exceeds the threshold
+        boolean result = isAboveThreshold.apply(temperature);
+
+        // Display the result
+        System.out.printf("Is temperature above threshold (%.2f)? %b\n", threshold, result);
+    }
+}

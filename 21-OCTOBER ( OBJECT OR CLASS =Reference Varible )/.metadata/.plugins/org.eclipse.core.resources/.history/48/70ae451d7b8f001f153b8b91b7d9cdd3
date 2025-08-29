@@ -1,0 +1,17 @@
+package com.program3;
+
+public class BankMain {
+
+	public static void main(String[] args) {
+		
+		Account ac = new Account();
+		
+		ac.bankName = "Punjab National Bank";
+		ac.accountHoldername = " Vicky Chaudhary";
+		ac.accountNumber = 0907000100429727;
+		
+				
+
+	}
+
+}

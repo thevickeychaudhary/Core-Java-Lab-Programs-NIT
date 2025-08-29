@@ -1,0 +1,50 @@
+package com.opps;
+
+import java.util.*;
+public class Main 
+{
+
+	public static void main(String[] args)
+	{
+	   
+		// Program 1  Product data
+		
+		Product mobile = new Product();
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.print("Enter the Product Name :");
+		mobile.productName = sc.nextLine();
+		System.out.print("Enter the Product Id :");
+		mobile.productId = sc.nextInt();
+		System.out.print("Enter the Product Price :");
+		mobile.productPrice = sc.nextDouble();
+		
+		// Calling Behavior
+	      mobile.setProductData();
+	      mobile.getProductInfo();
+	      sc.close();
+	      System.out.println("-----------------------------------------");
+	      
+	      // Program 2 Employee data 
+	      
+	      Employee sanju = new Employee();
+	      
+	      Scanner sa =  new Scanner(System.in);
+	      System.out.println("Enter your employee Id :");
+	      sanju.employeeId = sa.nextInt();
+	      System.out.println("Enter your employee Name :");
+	      sanju.employeeName = sa.nextLine();
+	      System.out.println("Enter your employee Salary :");
+	      sanju.employeeSalary = sa.nextDouble();
+	      
+	      sanju.setEmployeeData();
+	      sanju.getEmployeeData();
+	      
+	      
+		
+	
+
+	}
+
+}

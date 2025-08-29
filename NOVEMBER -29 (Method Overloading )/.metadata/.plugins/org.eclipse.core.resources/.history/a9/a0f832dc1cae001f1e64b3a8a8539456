@@ -1,0 +1,15 @@
+package com.method_overloading;
+
+public class ShapeCalculatorDemo
+{
+
+	public static void main(String[] args) 
+	{
+	   ShapeCulculator shape = new ShapeCulculator();
+	   
+	 System.out.println(shape.calculateArea(35, 74));
+	 
+	 System.out.println(shape.calculateArea(6.5));
+	}
+
+}

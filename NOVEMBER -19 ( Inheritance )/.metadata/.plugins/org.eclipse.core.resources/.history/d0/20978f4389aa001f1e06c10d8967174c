@@ -1,0 +1,15 @@
+package com.banking_system;
+
+public class BankDemo {
+
+	public static void main(String[] args)
+	{
+
+      SavingsAccount sc = new SavingsAccount(0, 0, 0);
+      
+      
+      CheckingAccount ac = new CheckingAccount(0, 0, 0); 
+
+	}
+
+}

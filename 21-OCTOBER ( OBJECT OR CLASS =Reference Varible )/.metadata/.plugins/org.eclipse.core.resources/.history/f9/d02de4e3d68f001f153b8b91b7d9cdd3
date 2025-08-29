@@ -1,0 +1,27 @@
+package com.program3;
+
+public class Atm {
+
+	String atmBankName;
+	String atmHolder;
+	String  atmNumber;
+	int cvv;
+	int pin;
+	int balance;
+	int withdrawAmount;
+	
+	public void atmDetils()
+	{
+		System.out.print("Welcome to "+atmBankName);
+		System.out.print("Atm Holder Name : "+atmHolder);
+		System.out.print("Atm number is : "+atmBankName);
+		System.out.print("Atm cvv is : "+cvv);
+		System.out.print("Main balance is : "+balance);
+		
+	}
+	public void Withdraw()
+	{
+		System.out.print("Withdraw amount is : "+withdrawAmount);
+		System.out.print("After withdraw the main Balance is :"+(balance-withdrawAmount));
+	}
+}

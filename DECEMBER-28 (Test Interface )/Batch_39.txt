@@ -1,0 +1,261 @@
+                                   SET - A
+                     -----------------------------------------
+Ques - 1
+------------
+Create two user-defined functional interfaces:
+
+Operation Interface:
+A functional interface with the method perform(int a, int b) that returns an int.
+The perform method should implement complex mathematical operations based on conditions.
+Conditions:
+If both a and b are greater than 0, return the sum of the squares of a and b.
+If the above condition is not met, return the sum of a and b.
+
+Greeting Interface:
+A functional interface with the method greet(String name, int age) that returns void.
+The greet method should implement intricate logic based on age and name length.
+Conditions:
+If the age is 18 or older, print a greeting indicating that the person is an adult.
+If the length of the name is greater than 5 and the age is less than 18, print a greeting indicating that the person has a long name and is not an adult yet.
+If none of the above conditions are met, print a suitable greeting.
+
+In the main method:
+Use an anonymous inner class to create an instance of the Operation interface with the implemented complex mathematical operations.
+Use another anonymous inner class to create an instance of the Greeting interface with the implemented intricate logic based on age and name length.
+Execute the complex mathematical operation with sample values (e.g., a = 4, b = 3) and print the result.
+Execute the complex greeting logic with sample age and name values (e.g., age = 38, name = "Virat") and print the personalized message.
+
+=======================================================
+
+Ques:-2)
+
+Create an abstract class named BankAccount with the following attributes and methods:
+
+Attributes:
+
+accountHolder (String): representing the account holder's name.
+balance (double): indicating the current balance in the account.
+Methods:
+
+deposit(double amount): abstract method to deposit a specified amount into the account.
+withdraw(double amount): abstract method to withdraw a specified amount from the account.
+displayAccountInfo(): abstract method that should return a string representing account information.
+Additionally, implement a common method:
+
+displayBalance(): a method with a default implementation in the abstract class that returns a string displaying the current balance.
+Create a concrete subclass that extends BankAccount:
+
+SavingsAccount:
+Create an additional attribute interestRate (double) for the savings account interest rate.
+Initialize the attributes using a parameterized constructor.
+Implement the deposit, withdraw, and displayAccountInfo methods.
+In a BankingMain class:
+
+Create instances of both BankAccount and SavingsAccount.
+Demonstrate the usage of all methods, including the common displayBalance method.
+
+=======================================================
+
+3)
+ Create two user-defined functional interfaces:
+
+BooleanOperation Interface:
+
+A functional interface with the method evaluate(int a, int b) that returns a boolean.
+
+
+logic to perform:
+
+Return true if a is divisible by 3, b is divisible by 5, and the sum of a and b is an even number; otherwise, return false.
+
+
+DoubleFunction Interface:
+
+A functional interface with the method calculate(double x, double y) that returns a double.
+
+
+logic to perform:
+
+If x is positive, y is negative, and x is an even number, return x cubed divided by y (if y is not zero) or 1 (if y is zero).
+
+If x is negative, y is positive, and y is an odd number, return the product of x, y, x, and y.
+
+If none of the above scenarios are met, return the sum of x and y.
+
+
+In the main method:
+
+Use an anonymous inner class to create an instance of the BooleanOperation interface with the implemented  boolean logic.
+
+Use another anonymous inner class to create an instance of the DoubleFunction interface with the implemented logic based on measurements.
+
+Execute the boolean operation with sample values (e.g., a = 9, b = 15) and print the result.
+
+Execute the double calculation with sample values (e.g., x = -6.0, y = 3.0) and print the calculated result.
+
+
+===========================================================
+                     SET - B
+         -----------------------------------------
+
+1) 
+Define a user defined class, SensorData , with private attributes double temperature, double humidity. To initialize these develop one parameterised
+constructor and provide setters and getters.
+
+Take main method in SensorData class and use Function(Predefined Functional interface) to analyse the temperature, which should take a SensorData instance as a parameter and use a functional interface to return the temperature and store and display the result.
+Double apply(SensorData Data).
+
+Take one local variable double threshold  with temperature 25.0.
+Define a second lambda expression using Function<Double, Boolean> type,  that takes a Double (temperature) as a parameter and returns true if the temperature is above a specified threshold (e.g., 25 degrees Celsius). Apply this function to check if the calculated temperature is above the given threshold and printf true or false as per return value.
+Boolean apply(Double temperature);
+
+
+
+
+===============================
+
+2)
+
+Abstract Task Management System
+
+Create an abstract class named Task with the following attributes and methods:
+
+Attributes:
+
+taskName (String): representing the name of the task.
+priority (int): indicating the priority level of the task.
+Methods:
+
+completeTask(): abstract method that should return a string indicating the completion status of the task.
+displayTaskInfo(): abstract method that should return a string representing task information.
+Additionally, implement a common method:
+
+displayPriority(): a method with a default implementation in the abstract class that returns a string displaying the priority level.
+Create a concrete subclass that extends Task:
+
+AssignmentTask:
+Create an additional attribute dueDate (String) for the assignment deadline.
+Initialize the attributes using a parameterized constructor.
+Implement the completeTask and displayTaskInfo methods.
+In a TaskMain class:
+
+Create instances of both Task and AssignmentTask.
+Demonstrate the usage of all methods, including the common displayPriority method.
+===================================
+
+3)
+
+Create two new functional interfaces, NumberChecker and CharChecker.
+
+NumberChecker Interface:
+
+Functional Interface with a method checkNumber that takes an int parameter and returns a boolean.
+
+CharChecker Interface:
+
+Functional Interface with a method checkChar that takes a char parameter and returns void.
+
+Main class:
+
+Create an anonymous inner class to implement the checkNumber method in the NumberChecker interface. This method should determine whether a given integer is prime.
+
+Create another anonymous inner class to implement the checkChar method in the CharChecker interface. This method should check if the ASCII value of a given character is prime.
+
+Introduce a static method named isPrime in the Main class to handle the prime checking logic for both numbers and ASCII values. This method should take an int parameter and return a boolean.
+
+
+In the main method:
+
+Create an instance of the NumberChecker interface using an anonymous inner class and execute the checkNumber method with a sample integer value (e.g., 7). Print the result.
+
+Create an instance of the CharChecker interface using an anonymous inner class and execute the checkChar method with a sample character (e.g., 'A'). Print the result.
+
+
+
+=======================================
+
+                     SET - B
+       -----------------------------------------
+
+
+1)
+Create two user-defined functional interfaces:
+
+BooleanOperation Interface:
+A functional interface with the method evaluate(int a, int b) that returns a boolean.
+
+logic to perform:
+Return true if a is divisible by 3, b is divisible by 5, and the sum of a and b is an even number; otherwise, return false.
+
+DoubleFunction Interface:
+A functional interface with the method calculate(double x, double y) that returns a double.
+
+logic to perform:
+If x is positive, y is negative, and x is an even number, return x cubed divided by y (if y is not zero) or 1 (if y is zero).
+If x is negative, y is positive, and y is an odd number, return the product of x, y, x, and y.
+If none of the above scenarios are met, return the sum of x and y.
+
+In the main method:
+Use an anonymous inner class to create an instance of the BooleanOperation interface with the implemented  boolean logic.
+Use another anonymous inner class to create an instance of the DoubleFunction interface with the implemented logic based on measurements.
+Execute the boolean operation with sample values (e.g., a = 9, b = 15) and print the result.
+Execute the double calculation with sample values (e.g., x = -6.0, y = 3.0) and print the calculated result.
+
+================================
+
+2)
+Create an abstract class named Employee with the following attributes and methods:
+
+Attributes:
+
+name (String): representing the name of the employee.
+employeeId (int): containing the employee ID.
+Methods:
+
+calculateSalary(): abstract method that should return the salary of the employee.
+generatePayStub(): abstract method that should return a string displaying the pay stub.
+Additionally, implement a common method:
+
+displayEmployeeInfo(): a method with a default implementation in the abstract class that returns a string displaying general employee information.
+Create a concrete subclass that extends Employee:
+
+Manager:
+Create an additional attribute numberOfSubordinates (int) for the number of subordinates the manager oversees.
+Initialize the attributes using a parameterized constructor.
+Implement the calculateSalary and generatePayStub methods.
+Include a getter method for retrieving the number of subordinates.
+In an EmployeeMain class:
+
+Create instances of both Employee and Manager.
+Demonstrate the usage of all methods, including the common displayEmployeeInfo method.
+
+
+
+=============================
+
+3)User Class:
+
+Create a User class with fields for username and isSubscribed (a boolean indicating the subscription status). Include a constructor and a toString method.
+
+
+class SubscriptionChecker:
+
+Supplier for User Information:
+
+Implement a private static method named generateUser with return type User, that uses a Supplier<User> to generate information about a user (e.g., username: "JohnDoe", subscription status: true) and returning an Object of User.
+
+Predicate for Subscription Check:
+
+Implement a private static method named checkSubscriptionStatus with parameter User, that uses a Predicate<User> to check if a given user is subscribed.
+
+
+Methods for Printing Information:
+
+Implement private static methods printUserInformation and printSubscriptionStatus with parameter as User , to print user information and subscription status, respectively.
+
+
+In the main method, demonstrate the use of the methods by generating user information, printing it, checking the subscription status, and printing the result.
+
+
+
+==============================

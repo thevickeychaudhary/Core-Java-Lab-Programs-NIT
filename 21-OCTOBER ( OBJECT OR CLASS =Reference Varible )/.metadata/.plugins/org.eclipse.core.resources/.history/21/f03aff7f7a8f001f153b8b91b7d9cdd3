@@ -1,0 +1,14 @@
+package com.program3;
+
+public class Account {
+
+	String name;
+	int accountNumber;
+	int dob;
+	String address;
+	
+	public void accountHolder()
+	{
+		
+	}
+}

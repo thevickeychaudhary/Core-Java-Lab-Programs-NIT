@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+D:\Naresh It\Java Work\Java Lab\NOVEMBER -12 (Multiple Inheritance )\.metadata\.plugins\org.eclipse.jdt.core
+235549409.index
+1870814099.index
+1865797976.index

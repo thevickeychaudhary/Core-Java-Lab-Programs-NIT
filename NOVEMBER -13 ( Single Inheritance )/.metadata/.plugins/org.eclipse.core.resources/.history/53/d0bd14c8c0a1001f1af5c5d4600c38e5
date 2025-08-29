@@ -1,0 +1,87 @@
+package com.single_inheritance;
+
+
+class Student
+{
+    protected String name;
+    protected int rollNumber;
+    
+    public Student(String name,int rollNumber)
+    {
+    	this.name = name;
+    	this.rollNumber = rollNumber;
+    }
+   
+    public void displayDetails()
+    {
+    	System.out.println("Student name is : "+name+"\nRoll number is : "+rollNumber);
+    }
+   
+//    public double calculatePercentage(double totalsubject)
+//    {
+//    	
+//    	return (physicsMarks+chemistryMarks+mathMarks)/3;
+//    }
+}
+class ScienceStudent extends Student
+{
+	private int physicsMarks;
+	private int chemistryMarks;
+	private int mathMarks;
+	
+	public ScienceStudent(String name,int rollNumber,int physicsMarks,int chemistryMarks,int mathMarks )
+	{
+		super(name,rollNumber);
+		this.physicsMarks = physicsMarks;
+		this.chemistryMarks = chemistryMarks;
+		this.mathMarks = mathMarks;
+	}
+	public void displayDetails()
+	{
+		super.displayDetails();
+		System.out.println("Physics Marks : "+physicsMarks+"\nChemistry Marks :"+chemistryMarks+"\nMath Marks : "+mathMarks);
+	}
+	
+	public double calculatePercentage()
+	{
+		//super.calculatePercentage(physicsMarks,chemistryMarks,physicsMarks);
+		
+		return (physicsMarks+chemistryMarks+mathMarks)/3;
+		
+	}
+	
+}
+class ArtStudent extends Student
+{
+	private int historyMarks;
+	private int geographyMarks;
+	private int englishMarks;
+	
+	public ArtStudent(String name,int rollNumber,int historyMarks,int geographyMarks,int englishMarks)
+	{
+		super(name,rollNumber);
+		this.historyMarks = historyMarks;
+		this.geographyMarks = geographyMarks;
+	}
+	public void displayDetails()
+	{
+		super.displayDetails();
+		System.out.println("Histroy Marks : "+historyMarks+"Geography Marks :"+geographyMarks+"English Marks : "+englishMarks);
+	}
+}
+
+
+public class StudentDemo 
+{
+	public static void main(String[] args) 
+	{
+
+          ScienceStudent ss = new ScienceStudent("Vicky",14,85,89,92);
+          System.out.println("Science Student Details ");
+          ss.displayDetails();
+          double  perc = ss.calculatePercentage();
+          System.out.println("Percentage is :"+perc);
+
+	}
+
+}

@@ -1,0 +1,27 @@
+package com.method_overloading;
+
+public class ShapeCalculatorDemo  // Elc Class
+{
+
+	public static void main(String[] args) 
+	{
+	   ShapeCulculator shape = new ShapeCulculator();
+	   
+	 System.out.println(shape.calculateArea(35, 74));
+	   
+	  
+	 
+	 
+	 //System.out.println(shape.calculateArea(6.5));
+	   double circle = shape.calculateArea(0);
+	   if(circle <=0)
+	   {
+		   System.out.println("Negative length or width for rectangle");
+	   }
+	   else
+	   {
+		   System.out.println(circle);
+	   }
+	}
+
+}

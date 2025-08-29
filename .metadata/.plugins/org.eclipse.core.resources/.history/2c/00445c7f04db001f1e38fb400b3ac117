@@ -1,0 +1,40 @@
+package Jan_24_Bakery_Simulation;
+
+public class BakeryMain {
+    public static void main(String[] args) {
+        Bakery bakery = new Bakery();
+
+        // Create and start the Baker thread
+        Baker baker = new Baker(bakery);
+        Thread bakerThread = new Thread(baker);
+        bakerThread.start();
+
+        // Create and start multiple Customer threads
+        String[] customerNames = {"Alice", "Bob", "Charlie", "Diana"};
+        Thread[] customerThreads = new Thread[customerNames.length];
+
+        for (int i = 0; i < customerNames.length; i++) {
+            Customer customer = new Customer(bakery, customerNames[i]);
+            customerThreads[i] = new Thread(customer);
+            customerThreads[i].start();
+        }
+
+        // Wait for the Baker thread to finish
+        try {
+            bakerThread.join();
+        } catch (InterruptedException e) {
+            System.out.println("Main thread interrupted while waiting for Baker.");
+        }
+
+        // Wait for all Customer threads to finish
+        for (Thread customerThread : customerThreads) {
+            try {
+                customerThread.join();
+            } catch (InterruptedException e) {
+                System.out.println("Main thread interrupted while waiting for Customers.");
+            }
+        }
+
+        System.out.println("Simulation ended. All goods have been produced and sold.");
+    }
+}

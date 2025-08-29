@@ -1,0 +1,16 @@
+package com.vicky.v1;
+
+      // 	ELC CLASS ( EXCUTABLE CLASS
+public class Main {
+
+	public static void main(String[] args) {
+		int sum = TwoDigitsSum.getSumofDigits(34);
+		System.out.println("The sum is "+sum) ;
+               
+ 
+		int difference = TwoDigitsDifference.getDiffOfDigits(38);
+		System.out.println("The diffrence of given digits is : "+difference);
+		
+	}
+
+}

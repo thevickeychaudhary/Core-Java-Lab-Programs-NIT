@@ -1,0 +1,64 @@
+package InterFace_Test;
+
+abstract class Task
+{
+	String taskName;
+	int priority;
+     
+	public Task(String taskName,int priority)
+	{
+		this.taskName=taskName;
+		this.priority=priority;
+	}
+	
+    abstract String completeTask();
+	
+	abstract String displayTaskInfo();
+	
+	public String displayPriority()
+	{
+		return "priority level :"+priority;
+	}
+}
+
+class AssignmentTask extends Task
+{
+    
+	String dueDate;
+    super(taskName,priority);
+    
+    
+    public AssignmentTask(String taskName,int priority,String dueDate)
+    {
+    	this.dueDate=dueDate;
+    }
+
+	@Override
+	String completeTask() 
+	{
+		
+		return null;
+	}
+
+	@Override
+	String displayTaskInfo() 
+	{
+		
+		return null;
+	}
+}
+
+
+
+public class ManagementDemo 
+{
+    public static void main (String args[])
+    {
+    	Task a = new AssignmentTask("AQ-11",90,"31-12-2024");
+    	
+    	System.out.println(a.completeTask());
+    	System.out.println(a.displayTaskInfo());
+    	System.out.println(a.displayPriority());
+    	
+    }
+}

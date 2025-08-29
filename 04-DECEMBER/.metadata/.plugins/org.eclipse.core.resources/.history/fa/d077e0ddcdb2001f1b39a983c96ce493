@@ -1,0 +1,38 @@
+package overriding;
+
+
+
+
+public class Shape
+{   
+	   public void draw()
+	   {
+		   System.out.println("Shape draw");
+	   }
+	   public void erase()
+	   {
+		   System.out.println("Shape Erase");
+	   }
+		
+	public static Shape randshape(Shape shape)
+	{
+		switch ((int)Math.random()*3)
+		{
+			case 0 :
+				Circle circle  =  new Circle ();
+				return circle;
+				
+			case 1 :
+				Square square = new Square();
+				return square;
+			case 2 :
+				Triangle triangle = new Triangle();
+				return triangle;
+			
+		}
+	}
+	
+	
+		
+}
+

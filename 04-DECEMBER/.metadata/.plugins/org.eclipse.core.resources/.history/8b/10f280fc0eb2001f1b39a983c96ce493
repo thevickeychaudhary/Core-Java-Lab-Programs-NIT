@@ -1,0 +1,24 @@
+package overriding2;
+
+public class HospitalManagementSystem {
+
+	public static void main(String[] args)
+	{
+//		HospitalStaff hospital =  new HospitalStaff ("Gaurav",25,"Compounder");
+//		hospital.work();
+//		Doctor doctor = new Doctor("Navneet ",25,"Doctor","Ortho");
+//		doctor.work();
+//		Nurse nurse = new Nurse ("Sonam",30,"Nurse",10);
+//		nurse.work();
+		
+		HospitalStaff hospital = null;
+		
+		hospital = new Doctor("Navneet ",25,"Doctor","Ortho");
+		hospital.work();
+		
+		
+		
+
+	}
+
+}

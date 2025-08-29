@@ -1,0 +1,27 @@
+package com.opps;
+
+import java.util.*;
+public class Main 
+{
+
+	public static void main(String[] args)
+	{
+	   
+		// Program 1 
+		Product prod = new Product();
+		
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter the Product Id :");
+		prod.productId = sc.nextInt();
+		System.out.println("Enter the Product Name :");
+		prod.productName = sc.nextLine();
+		System.out.println("Enter the Product Price :");
+		prod.productPrice = sc.nextDouble();
+		
+		// Calling Behavior
+		
+	
+
+	}
+
+}

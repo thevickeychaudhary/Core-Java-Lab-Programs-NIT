@@ -1,0 +1,39 @@
+/*
+ Program 01:
+-----------
+Write a Program on OOPs to define Product class properties and behaviour.
+
+properties :
+productId : int
+productName : String
+productPrice : double
+
+Initialize these properties with the help of Methods using Scanner class not by using Object reference.
+
+behavior:
+setProductData() : public void
+getProductInfo() : public void
+ */
+
+
+
+package com.opps;
+
+public class Product
+{   
+	
+    int productId;        // instance variable
+    String productName;    //----------------
+    double productPrice;    // ---------------
+    
+    
+    public void setProductData()
+    {
+    	
+    }
+    
+    public void getProductInfo()
+    {
+    	
+    }
+}

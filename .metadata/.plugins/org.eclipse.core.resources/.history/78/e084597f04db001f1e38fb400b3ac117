@@ -1,0 +1,25 @@
+package Jan_24_Bakery_Simulation;
+
+public class Customer implements Runnable {
+    private Bakery bakery;
+    private String customerName;
+
+    public Customer(Bakery bakery, String customerName) {
+        this.bakery = bakery;
+        this.customerName = customerName;
+    }
+
+    @Override
+    public void run() {
+        while (!bakery.isProductionFinished()) {
+            bakery.buyGoods(customerName);
+            try {
+                Thread.sleep(100); // Simulate time taken to buy goods
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                System.out.println(customerName + " thread interrupted.");
+            }
+        }
+        System.out.println(customerName + " has finished buying goods.");
+    }
+}

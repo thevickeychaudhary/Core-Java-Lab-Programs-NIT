@@ -1,0 +1,15 @@
+package com.method_overloading;
+
+public class ShapeCulculator   // BLC Class
+{
+   public int calculateArea(int length, int width)
+   {
+	   return length*width;
+   }
+   public double calculateArea(double radius)
+   {
+	   return 3.14*radius*radius;
+   }
+   
+   
+}

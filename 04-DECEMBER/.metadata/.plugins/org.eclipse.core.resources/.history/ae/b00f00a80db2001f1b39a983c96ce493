@@ -1,0 +1,21 @@
+package overriding2;
+
+ class HospitalStaff 
+{
+    private String name;
+    private int age;
+    private String role;
+    
+    public HospitalStaff (String name,int age,String role)
+    {
+    	this.name=name;
+    	this.age=age;
+    	this.role=role;
+    }
+    
+    public void work()
+    {
+    	System.out.println(name+"Doctor is working "+"as a "+role);
+    }
+
+}

@@ -1,0 +1,20 @@
+package com.opps;
+
+public class Product
+{   
+	
+    int productId;        // instance variable
+    String productName;    //----------------
+    double productPrice;    // ---------------
+    
+    
+    public void setProductData()
+    {
+    	
+    }
+    
+    public void getProductInfo()
+    {
+    	
+    }
+}

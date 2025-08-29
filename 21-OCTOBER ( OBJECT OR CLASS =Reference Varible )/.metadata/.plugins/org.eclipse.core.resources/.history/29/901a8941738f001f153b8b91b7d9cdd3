@@ -1,0 +1,18 @@
+package com.opps;
+
+public class DogElc {
+
+	public static void main(String[] args) {
+		
+		 Dog d = new Dog();
+		 
+		 d.name = "Tommy";
+		 d.height = 2.5;
+		 d.age = 5;
+		 
+		 // caling Behaviour
+		 
+		 d.getDogInformation();
+	}
+
+}

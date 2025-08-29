@@ -1,0 +1,47 @@
+package com.single_inheritance;
+
+
+class Vehicle
+{
+	String make;
+	String model;
+	int year;
+	
+	public Vehicle(String make,String model,int year)
+	{
+		this.make = make;
+		this.model = model;
+		this.year = year;
+	}
+	
+	public void displayDetails()
+	{
+		System.out.println("The Vechile make by " +make+"\nModel is "+model+"\nmaking year is "+year);
+	}
+}
+class Car extends Vehicle
+{
+	int numberOfDoors;
+	public Car(String make,String model,int year,int numberOfDoors)
+	{
+		super(make,model,year);
+		this.numberOfDoors = numberOfDoors;
+	}
+	public void displayCarDetails()
+	{
+		displayDetails();
+		System.out.println("Number of Doors is : "+numberOfDoors);
+	}
+}
+
+public class VehicleDemo
+{
+
+	public static void main(String[] args)
+	{
+		Car c1 = new Car("BMW","A1",1990,4);
+		c1.displayCarDetails();
+
+	}
+
+}

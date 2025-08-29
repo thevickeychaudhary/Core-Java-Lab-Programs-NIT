@@ -1,0 +1,10 @@
+package com.parameterVariable;
+
+public class EmployeeDemo {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

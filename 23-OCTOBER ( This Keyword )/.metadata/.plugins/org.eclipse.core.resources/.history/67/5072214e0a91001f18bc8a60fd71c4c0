@@ -1,0 +1,10 @@
+package com.parameterVariable;
+
+public class Employee {
+
+	private String  firstName;
+	private String  lastName;
+	private int     employeeId;
+	private double  salary;
+	private int     noOfProject;
+}

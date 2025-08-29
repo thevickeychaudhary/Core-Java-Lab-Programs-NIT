@@ -1,0 +1,18 @@
+package com.program3;
+
+public class Account {
+    
+	String bankName;
+	String accountHoldername;
+	String accountNumber;
+	String address;
+	
+	public void accounDetails()
+	{
+		System.out.print("Welcome to "+bankName);
+		System.out.print("Your name is "+accountHoldername);
+		System.out.print(accountHoldername+" your account number is "+accountNumber);
+		System.out.print (accountHoldername+" your address is "+address);
+		
+	}
+}

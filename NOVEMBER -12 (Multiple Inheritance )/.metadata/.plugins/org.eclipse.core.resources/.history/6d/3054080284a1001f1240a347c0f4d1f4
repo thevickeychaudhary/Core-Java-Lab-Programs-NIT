@@ -1,0 +1,55 @@
+package com.multiple;
+
+class LibraryItem
+{
+	String title;
+	
+	public LibraryItem(String title)
+	{
+		this.title = title;
+	}
+	public void displayInfo()
+	{
+		System.out.println(" the title of the library item"+title);
+	}
+}
+
+class Book extends LibraryItem
+{
+    String author;
+	public Book(String title,String author) {
+		super(title);
+		this.author = author;
+	}
+	public void displayBookInfo()
+	{
+		System.out.println("The author name is :"+author);
+	}
+	
+}
+
+class Ebook extends Book
+{
+    String fileFormat;
+	public Ebook(String title, String author,String fileformat) {
+		super(title, author);
+		this.fileFormat = fileFormat;
+		// TODO Auto-generated constructor stub
+	}
+	
+}
+
+
+
+
+
+
+public class LibraryDemo 
+{
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

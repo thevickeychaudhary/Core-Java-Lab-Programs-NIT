@@ -1,0 +1,22 @@
+package com.program3;
+
+public class BankMain {
+
+	public static void main(String[] args) {
+		
+		Account ac = new Account();
+		
+		ac.bankName = "Punjab National Bank";
+		ac.accountHoldername = " Vicky Chaudhary";
+		ac.accountNumber = "XXXX429727";
+		ac.address = "Bhot , Uchchain, Baharatpur Raj (321303)";
+		
+		//CALLING BEHAVIOUR
+		
+		ac.accounDetails();
+		
+				
+
+	}
+
+}

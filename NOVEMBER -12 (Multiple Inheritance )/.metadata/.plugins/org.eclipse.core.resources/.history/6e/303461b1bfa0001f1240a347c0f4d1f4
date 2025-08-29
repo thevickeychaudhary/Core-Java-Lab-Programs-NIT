@@ -1,0 +1,22 @@
+package com.multiple;
+
+class Person
+{
+	String name;
+	int age;
+	
+	public void displayInfo()
+	{
+		
+	}
+}
+
+
+
+public class MultipleDemo1
+{
+    public static void main (String []args)
+    {
+    	
+    }
+}

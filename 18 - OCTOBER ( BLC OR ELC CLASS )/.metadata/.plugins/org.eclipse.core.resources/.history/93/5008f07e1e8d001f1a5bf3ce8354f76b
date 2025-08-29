@@ -1,0 +1,12 @@
+package com.vicky.v1;
+//Program 3
+public class NextMultipleOfHundred {
+
+	   public static int getNextMultipleOfHundred(int x)
+	   {
+		 int y = x/10;  
+		 y=y+1;
+		 return y*100;
+	   }
+	   
+}

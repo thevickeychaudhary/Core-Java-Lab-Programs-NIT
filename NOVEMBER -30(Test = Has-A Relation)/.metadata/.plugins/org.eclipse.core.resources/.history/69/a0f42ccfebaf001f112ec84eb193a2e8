@@ -1,0 +1,46 @@
+package Set_C;
+
+class Employee 
+{
+	String name;
+	int employeeId;
+	
+	public Employee(String name,int employeeId)
+	{
+		this.name=name;
+        this.employeeId=employeeId;		
+	}
+	
+	public void displayDetails()
+	{
+		System.out.println("Empoyee name = "+name+"\n EmployeeId is = "+employeeId);
+	}
+}
+
+class Manager extends Employee
+{
+
+	public Manager(String name, int employeeId) 
+	{
+		super(name, employeeId);
+	
+	}
+	public void assignTask()
+	{
+		synchronized (STR) {
+			
+		}
+	}
+	
+}
+
+
+public class EmployeeDemo
+{
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

@@ -1,0 +1,49 @@
+package Jan_24_Bakery_Simulation;
+
+public class Bakery {
+    private int goodsAvailable = 0;
+    private final int MAX_GOODS_PER_DAY = 100;
+    private int goodsProducedToday = 0;
+
+    public synchronized void bakeGoods() {
+        while (goodsAvailable > 0 || goodsProducedToday >= MAX_GOODS_PER_DAY) {
+            try {
+                wait(); // Wait if goods are available or production limit is reached
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                System.out.println("Baker thread interrupted.");
+            }
+        }
+
+        if (goodsProducedToday < MAX_GOODS_PER_DAY) {
+            int goodsToBake = Math.min(10, MAX_GOODS_PER_DAY - goodsProducedToday);
+            goodsAvailable += goodsToBake;
+            goodsProducedToday += goodsToBake;
+            System.out.println("Baker baked " + goodsToBake + " goods. Total produced today: " + goodsProducedToday);
+            notifyAll(); // Notify customers that goods are available
+        }
+    }
+
+    public synchronized void buyGoods(String customerName) {
+        while (goodsAvailable == 0 && !isProductionFinished()) {
+            try {
+                wait(); // Wait if no goods are available and production is not finished
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                System.out.println(customerName + " thread interrupted.");
+            }
+        }
+
+        if (goodsAvailable > 0) {
+            goodsAvailable--;
+            System.out.println(customerName + " bought 1 good. Goods left: " + goodsAvailable);
+            if (goodsAvailable == 0) {
+                notifyAll(); // Notify baker to bake more goods
+            }
+        }
+    }
+
+    public synchronized boolean isProductionFinished() {
+        return goodsProducedToday >= MAX_GOODS_PER_DAY && goodsAvailable == 0;
+    }
+}

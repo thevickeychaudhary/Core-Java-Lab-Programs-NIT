@@ -1,0 +1,5 @@
+package Feb_10_ArrayList;
+
+public record FoodCustomer() {
+
+}

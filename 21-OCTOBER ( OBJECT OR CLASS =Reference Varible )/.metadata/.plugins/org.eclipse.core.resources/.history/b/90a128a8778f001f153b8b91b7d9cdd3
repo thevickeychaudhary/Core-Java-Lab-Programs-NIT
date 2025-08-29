@@ -1,0 +1,22 @@
+package com.program2;
+
+public class FanElc {
+
+	public static void main(String[] args) {
+		
+		FanBlc bajaj = new FanBlc();
+		
+		bajaj.name = "BAJAJ";
+		bajaj.coil = "Copper";
+		bajaj.wings = 3;
+		
+		// CALLING BEHAVIOUR
+		
+		bajaj.switchOff();
+		bajaj.switchOn();
+		
+		
+
+	}
+
+}
